@@ -1,0 +1,6 @@
+{
+  "name": "HOME NEXUS",
+  "description": "Sistem Manajemen Keluarga Modern Terintegrasi untuk Keuangan, Tugas Rumah, Inventaris, Perkembangan Anak, dan Kalender Keluarga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
